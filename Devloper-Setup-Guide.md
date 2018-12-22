@@ -1,10 +1,8 @@
 Download and install Python 3.7. from [https://www.python.org/downloads/](https://www.python.org/downloads/)
 
-Add python to the Path environment variable.
+Using cmd, add python to the Path environment variable.
 
 `set PATH=%PATH%;C:\Python37\`
-
-
 
 Use pip to install PyQt5 and clipboard.
 
