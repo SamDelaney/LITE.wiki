@@ -4,7 +4,7 @@ Add python to the Path environment variable.
 `set PATH=%PATH%;C:\Python37\`
 
 Use pip to install PyQt5.
-'python -m pip install PyQt5'
+`python -m pip install PyQt5`
 
 Clone this repository.
 You can now run the application from IDLE at LITE/LITE.py
