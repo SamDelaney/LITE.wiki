@@ -8,9 +8,8 @@ Add python to the Path environment variable.
 
 Use pip to install PyQt5 and clipboard.
 
-`python -m pip install PyQt5`
-
-`python -m pip install clipboard`
+`python -m pip install PyQt5
+python -m pip install clipboard`
 
 
 
