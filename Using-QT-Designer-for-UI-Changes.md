@@ -1,6 +1,6 @@
 Open Designer and load a .ui file.
 
-After making your changes, convert the .ui file to Python with
+After making your changes, convert the .ui file to Python in cmd with
 
 `python -m PyQt5.uic.pyuic -x [FILENAME].ui -o [FILENAME].py`
 
