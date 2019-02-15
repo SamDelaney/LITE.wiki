@@ -10,6 +10,8 @@ Use pip to install PyQt5 and clipboard.
 
 `python -m pip install clipboard`
 
+Install pywin32 from [https://github.com/mhammond/pywin32/releases](https://github.com/mhammond/pywin32/releases)
+
 
 
 Clone this repository.
